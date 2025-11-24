@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Xiomara</title>
+</head>
+<body>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+
+
+        <div class="div2"></div>
+    <div class="div1">
+        <img src="imagen.jpeg">
+    </div>
+
+    <div class="tresd"><model-viewer src="index.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button></div>
+
+
+    <div class="div3">
+    <div class="text-container">
+        <p><b>1.	INTRODUCCIÓN</b></p>
+        <p>El informe describe el proceso completo de diseño, modelado, impresión 3D y montaje de un motor de dos cilindros, desarrollado mediante el uso del software Autodesk Inventor y tecnologías de manufactura aditiva. A diferencia de los procesos tradicionales como la fundición en arena, este proyecto se centra en la fabricación digital, la cual permite obtener piezas con mayor precisión dimensional, mejor acabado y una reproducción fiel de geometrías internas complejas.</p>
+    </div>
+    </div>
+
+
+    <div class="objetivo">
+        <p><b>2.	OBJETIVO GENERAL Y ESPECÍFICOS</b></p>
+        <p><b>Objetivo general</b>:El objetivo general de este estudio es analizar detalladamente el proceso de fabricación del soporte de eje, bridado con ranura y manga larga en Barrenados y Fabricaciones S.A.C., con el fin de identificar las oportunidades de mejora que optimicen la calidad del producto y la eficiencia del proceso de fabricación.</p>
+        <p><b>Objetivos específicos:</b></p>
+        <p>
+            <ul>
+                <li>Modelar en Autodesk Inventor cada uno de los componentes que conforman el motor de dos cilindros, respetando las dimensiones y especificaciones técnicas.</li>
+                <li>Convertir los diseños CAD a formato STL y preparar adecuadamente los archivos para su impresión 3D, configurando parámetros óptimos de material, resolución y soportes.</li>
+            </ul>
+        </p>
+    </div>
+    <div class="div4">
+    <div class="herramientas">
+
+
+        <p><b>3.	HERRAMIENTAS Y MATERIALES</b></p>
+        <p>Para la fabricación del motor de dos cilindros mediante impresión 3D se utilizaron diversas herramientas, equipos y materiales proporcionados por el FabLab, los cuales permitieron modelar, imprimir y ensamblar cada uno de los componentes del motor.</p>
+
+        <p><b>3.1. Herramientas digitales</b></p>
+        <p>
+            <ul>
+                <li><b>Autodesk Inventor Professional 2025:</b>
+                    <p>Software utilizado para modelar todas las piezas del motor (bloque de cilindros, pistones, biela, tapa de biela, cigüeñal, cojinetes y retenedores). Permitió crear geometrías precisas, aplicar restricciones y generar archivos técnicos para impresión. </p>
+                </li>
+                <li><b>Software de laminado (Bambu Lab):</b>
+                    <p>Programa empleado para convertir los modelos CAD al código G requerido por la impresora. Permitió configurar parámetros como altura de capa, soportes, velocidad y temperatura.</p>
+                </li>
+            </ul>
+        </p>
+
+        <p><b>3.2. Herramientas de fabricación</b></p>
+        <ul>
+            <li><b>Impresora 3D FDM:</b>
+                <p>Equipo encargado de la fabricación física de las piezas. Se utilizó una impresora basada en tecnología de deposición fundida, adecuada para imprimir modelos mecánicos con buena resolución.</p>
+            </li>
+            <li><b>Boquillas estándar de 0.4 mm:</b>
+                <p>Utilizadas para obtener un equilibrio entre detalle y tiempo de impresión.</p>
+            </li>
+            <li><b>Espátula y pinzas:</b>
+                <p>Herramientas manuales para retirar con seguridad las piezas de la base de impresión una vez finalizado el proceso.</p>
+            </li>
+            </ul>
+        
+        <p><b>3.3. Materiales utilizados</b></p>
+        <ul>
+            <li><b>Filamento ABS/PLA:</b>
+                <p>Material principal para la impresión del motor. Se seleccionó por su facilidad de impresión, baja deformación y adecuado acabado superficial. Fue utilizado para todas las piezas del motor, incluyendo pistones, cilindros, cigüeñal, biela y retenedores.</p>
+            </li>
+            <li><b>Soportes generados automáticamente:</b>
+                <p>Utilizadas para obtener un equilibrio entre detalle y tiempo de impresión.</p>
+            </li>
+            <li><b>Espátula y pinzas:</b>
+                <p>Estructuras temporales utilizadas para sostener geometrías complejas durante la impresión.</p>
+            </li>
+            <li><b>Lija fina:</b></li>
+                <p>Usada durante el postprocesado para mejorar el acabado en superficies rugosas o con marcas de soporte.</p>
+            </ul>
+
+        <p><b>3.4. Elementos adicionales para ensamblaje</b></p>
+        <ul>
+            <li><b>Tornillos y pernos</b>
+                <p>Utilizados para unir piezas como la tapa de la biela y los retenedores.</p>
+            </li>
+            <li><b>Boquillas estándar de 0.4 mm:</b>
+                <p>Utilizadas para obtener un equilibrio entre detalle y tiempo de impresión.</p>
+            </li>
+            <li><b>Lubricante ligero:</b>
+                <p>Aplicado en uniones móviles para facilitar el movimiento del cigüeñal y los pistones durante las pruebas de funcionamiento.</p>
+            </li>
+            </ul>
+        </div>
+    </div>
+    <div class="div5">
+    <div class="etapas">
+        <p><b>4.	ETAPAS DEL PROYECTO</b></p>
+        <p>A continuación, se describen las etapas realizadas para el diseño, modelado, preparación, impresión y ensamblaje del motor de dos cilindros.</p>
+        <p><b>4.1.  Diseño del Motor de 2 Cilindros en Autodesk Inventor</b></p>
+        <p><b>Paso 1: Crear Caja de dos Cilindros de Motor</b>
+
+            <ol>
+                <p><b>A.	Crear el Bloque Base del Motor</b></p>
+                <ol>
+                    <li><b>Abrir Autodesk Inventor:</b></li>
+                    <ul>
+                        <li>En la vista superior, selecciona la herramienta <b>Rectangle</b> para crear el contorno base.</li>
+                        <li>Dimensiones: 228.5 mm (longitud) x 210 mm (ancho).</li>
+                    </ul>
+                    <li><b>Extrusión:</b></li>
+                    <ul>Después de dibujar el rectángulo, usa la herramienta <b>Extrude</b> de 253.87 mm, como se indica en las dimensiones.
+                    </ul>
+                </ol>
+            </ol>
+            <p class="fuente">Imagen N1: Sketch de Bloque Base del Motor</p>
+            <img src="image1.png"> <img src="image2.png">
+            <p class="fuente">Fuente: Elaboración propia</p>
+
+            <ol>
+                <p><b>B.	Crear los Cilindros</b></p>
+                <ol>
+
+                    <li><b>Crear el Primer Cilindro:</b></li>
+                    <ul>
+                        <li>En la cara superior del bloque, crea un círculo usando la herramienta <b>Circle</b>.</li>
+                        <li>Diámetro: 80 mm.</li>
+                        <li>Coloca el círculo centrado en el bloque, a una distancia de 89.11 mm (según el dibujo).</li>
+                        <li>Usa <b>Extrude</b> de 210 mm, esto formará el primer cilindro dentro del bloque.</li>
+                    </ul>
+
+                    <li><b>Crear el Segundo Cilindro:</b></li>
+                    <ul>Después de dibujar el rectángulo, usa la herramienta <b>Extrude</b> de 253.87 mm, como se indica en las dimensiones.
+                    </ul>
+                    <li><b>Crear el Segundo Cilindro:</b></li>
+                    <ul>
+                        <li>Dibuja un círculo en la cara superior del bloque, similar al primer cilindro.</li>
+                        <li>Distancia entre cilindros: Usa la herramienta de restricción <b>Distance</b> para colocar el segundo cilindro a una distancia de 89.11 mm (de acuerdo a las dimensiones de la vista superior en las imágenes).</li>
+                        <li>Diámetro: 80 mm.</li>
+                        <li>Extrusión: Igual que el primer cilindro, usa <b>Extrude</b> para darle altura.</li>
+                    </ul>
+
+                    <li><b>Posicionamiento de los Cilindros:</b></li>
+                    <ul>
+                        <li>Asegúrate de que ambos cilindros estén correctamente alineados y centrados en la base utilizando <b>Constraints</b> (restricciones).</li>
+                    </ul>
+                </ol>
+            </ol>
+            <p class="fuente">Imagen N2: Sketch y Modelado de Cilindros</p>
+            <img src="image3.png"> <img src="image4.png">
+            <p class="fuente">Fuente: Elaboración propia</p>
+
+            <ol>
+                <p><b>C.	Crear los Pasajes Internos </b></p>
+                <ol>
+                    <li><b>Crear Pasajes de Refrigeración:</b></li>
+                    <ul>
+                        <li>Si es necesario, puedes crear pasajes de refrigeración o de combustible dentro del bloque de cilindros.</li>
+                        <li>Usa la herramienta <b>Extrude Cut</b> para hacer cortes en las paredes de los cilindros o en la base del motor, de acuerdo con el diseño.</li>
+                    </ul>
+                    <li><b>Agujeros de Fijación:</b></li>
+                    <ul>
+                        <li>En el lado del bloque de cilindros, utiliza la herramienta <b>Hole</b> para crear los agujeros de fijación para el montaje del motor. Los agujeros deben tener las dimensiones de 8 mm de diámetro.</li>
+                    </ul>
+                    <li>Guardar el archivo:</li>
+                    <ul>
+                        <li>Guarda el archivo como <b>Bloque_Base.ipt.</b></li>
+                    </ul>
+                </ol>
+            </ol>
+            <p class="fuente">Imagen N3: Modelado en 3D de Caja de Cilindros</p>
+            <img class="imagen5" src="image5.png">
+            <p class="fuente">Fuente: Elaboración propia</p>
+        </p>
+
+        <p><b>Paso 2: Crear el Pistón</b>
+        <ol>
+            <li><b>Modelado del Pistón:</b></li>
+            <ul>
+                <li>Dibuja un círculo en el plano de la sección transversal del cilindro.</li>
+                <li>Diámetro del pistón: 80 mm (para que encaje en el cilindro).</li>
+                <li>Altura del pistón: 53 mm.</li>
+            </ul>
+            <li><b>Crear el Canal del Bulón:</b></li>
+            <ul>
+                <li>En el pistón, usa la herramienta <b>Hole</b> para crear el agujero para el bulón.</li>
+                <li>Diámetro del agujero: 19 mm </li>
+                <li>Posición del agujero: Asegúrate de colocar el agujero en la parte superior central del pistón.</li>
+            </ul>
+            <li><b>Modelar los Anillos de Compresión:</b></li>
+            <ul>
+                <li>Crea anillos de compresión utilizando la herramienta <b>Revolve</b> para generar los anillos alrededor del pistón.</li>
+                <li>Anillo de compresión: Colócalo en la parte superior e inferior del pistón, con las dimensiones especificadas de acuerdo con el diseño.</li>
+            </ul>
+            <li><b>Guardar el archivo:</b></li>
+            <ul>
+                <li>Guardar el archivo del pistón como <b>Piston.ipt</b></li>
+            </ul>
+        </ol>
+        <p class="fuente">Imagen N4: Modelado en 3D de Pistón</p>
+        <img class="imagen6"src="image6.png"> <img src="image7.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        </p>
+
+        <p><b>Paso 3: Crear el Retén del Bulón </b>
+        <ol>
+            <li><b>Modelado del Retén:</b></li>
+            <ul>
+                <li>Dibuja un cilindro en el plano de la sección transversal del bulón.</li>
+                <li>Diámetro del retén: 19 mm</li>
+                <li>Longitud: 61 mm.</li>
+                <li>Utiliza la herramienta <b>Extrude</b> para dar volumen al retén.</li>
+            </ul>
+            <li><b>Modelado del Anillo de Compresión:</b></li>
+            <ul>
+                <li>Usa la herramienta <b>Extrude</b> y <b>Revolve</b> para crear el anillo de compresión alrededor del pistón, con un grosor de 13 mm.</li>
+            </ul>
+            <li><b>Guardar el archivo:</b></li>
+            <ul>
+                <li>Guarda el archivo del pistón como <b>Reten.ipt.</b></li>
+            </ul>
+        </ol>
+        <p class="fuente">Imagen N5: Modelado en 3D retén de bulón</p>
+        <img class=imagen8 src="image8.png"> <img class=imagen9 src=image9.png>
+        <p class="fuente">Fuente: Elaboración propia</p>
+        </p>
+        <p><b>Paso 4: Crear la Biela</b>
+        <ol>
+            <li><b>Modelado de la Biela:</b></li>
+            <ul>
+                <li>Abre Inventor y selecciona <b>Nuevo</b> y luego <b>Archivo de Pieza (Part).</b></li>
+                <li>Asegúrate de que las unidades estén en <b>milímetros.</b></li>
+            </ul>
+            <li><b>Crear un círculo base (sección transversal):</b></li>
+            <ul>
+                <li>Selecciona el <b>Plano de trabajo</b> (X-Y) y usa la herramienta <b>Circle</b> para dibujar el contorno de la biela.</li>
+                <li><b>Diámetro:</b> 10 mm </li>
+            </ul>
+            <li><b>Extrusión de la base de la biela:</b></li>
+            <ul>
+                <li>Después de crear el círculo, selecciona la herramienta <b>Extrude</b> para darle volumen a la pieza.</li>
+                <li><b>Altura de la biela:</b> 150 mm </li>
+                <li>Asegúrate de que la biela tenga la forma básica y plana.</li>
+            </ul>
+            <li><b>Crear los detalles (huecos y agujeros):</b></li>
+            <ul>
+                <li>En el extremo superior de la biela, crea un círculo con diámetro de 37 mm. Esto representará el agujero para el bulón.</li>
+                <li>Utiliza <b>Extrude Cut</b> para hacer un corte y formar el agujero de la biela.</li>
+                <li>Luego, utiliza <b>Fillet</b> para redondear los bordes de la biela con un radio de 10 mm.</li>
+                <li>En el otro extremo de la biela, repite el mismo proceso para crear otro agujero para el pasador, usando un diámetro de 37 mm.</li>
+            </ul>
+            <li><b>Fillet (redondeo) en los bordes:</b></li>
+            <ul>
+                <li>Usa <b>Fillet</b> con radio de 30 mm para redondear las esquinas laterales de la biela para darle un acabado más suave.</li>
+            </ul>
+            <li><b>Guardar archivo:</b></li>
+            <ul>
+                <li>Guarda el archivo con el nombre Biela.ipt.</li>
+            </ul>
+        </ol>
+        <p class="fuente">Imagen N6: Modelado en 3D de la biela</p>
+        <img class="imagen10" src="image10.png"> <img class="imagen10" src="image11.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        </p>
+        <p><b>Paso 5: Crear Tapa de la Biela </b>
+        <ol>
+            <li><b>Modelado de la Tapa Biela:</b></li>
+            <ul>
+                <li>Inicia un nuevo archivo de pieza en Inventor y selecciona el plano adecuado (X-Y).</li>
+                <li>Usa la herramienta <b>Circle</b> para dibujar un círculo con un diámetro de 45 mm en la sección de la tapa de la biela.</li>
+            </ul>
+            <li><b>Extrusión de la tapa:</b></li>
+            <ul>
+                <li>Usa la herramienta <b>Extrude</b> para darle 30 mm de altura a la tapa de la biela (según las especificaciones).</li>
+            </ul>
+            <li><b>Corte interior para el pasador:</b></li>
+            <ul>
+                <li>En la parte central de la tapa de la biela, dibuja un círculo con <b>diámetro de 27.5 mm</b> para el agujero de ajuste.</li>
+                <li>Usa <b>Extrude Cut</b> para crear este agujero en la tapa.</li>
+            </ul>
+            <li><b>Crear los agujeros para los tornillos de fijación:</b></li>
+            <ul>
+                <li>Dibuja los agujeros necesarios para los tornillos con la herramienta <b>Hole</b>, especificando el diámetro y la ubicación correcta, según los dibujos de la tapa de la biela.</li>
+            </ul>
+            <li><b>Fillet para los bordes:</b></li>
+            <ul>
+                <li>Usa la herramienta <b>Fillet</b> para añadir radios <b>5 mm</b> a los bordes de la tapa de la biela.</li>
+            </ul>
+            <li><b>Guardar archivo:</b></li>
+            <ul>
+                <li>Guarda este archivo como Tapa_Biela.ipt.</li>
+            </ul>
+        </ol>
+        <p class="fuente">Imagen N7: Modelado en 3D de la tapa biela</p>
+        <img class="imagen12"src="image12.png"> <img src="image13.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        </p>
+        <p><b>Paso 6: Crear Cojinete</b>
+        <ol>
+            <li><b>Modelado del Cojinete:</b></li>
+            <ul>
+                <li>Crea un nuevo archivo de pieza en Inventor y selecciona el plano de trabajo.</li>
+                <li>Dibuja un círculo de <b>diámetro 45 mm.</b></li>
+            </ul>
+            <li><b>Extrusión del cojinete:</b></li>
+            <ul>
+                <li>Usa la herramienta <b>Extrude</b> para darle una altura de <b>18 mm</b> al cojinete.</li>
+            </ul>
+            <li><b>Agujero central:</b></li>
+            <ul>
+                <li>Dibuja un círculo con <b>diámetro de 42 mm</b> en el centro de la base del cojinete.</li>
+                <li>Utiliza <b>Extrude Cut</b> para perforar el agujero en la pieza.</li>
+            </ul>
+            <li><b>Guardar archivo:</b></li>
+            <ul>
+                <li>Guarda el archivo como Cojinete.ipt.</li>
+            </ul>
+        </ol>
+        <p class="fuente">Imagen N8: Modelado en 3D del cojinete</p>
+        <img class="imagen14"src="image14.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        </p>
+
+        <p><b>Paso 7: Crear el Cigüeñal </b>
+        <ol>
+            <li><b>Modelado del Cigüeñal:</b></li>
+            <ul>
+                <li>Abre Autodesk Inventor y selecciona Nuevo.</li>
+                <li>Asegúrate de que las unidades estén configuradas en milímetros.</li>
+            </ul>
+            <li><b>Dibuja la Forma Básica del Cigüeñal</b>
+                <ul>
+                    <li><b>Círculo Base:</b></li>
+                    <ul>
+                        <li>Dibuja un círculo con Ø55 mm en el plano X-Y.</li>
+                        <li>Usa la herramienta <b>Extrude</b> para darle 54 mm de longitud a esta primera sección del cigüeñal (tal como aparece en la vista lateral).</li>
+                    </ul>
+                </ul>
+            </li>
+            <li><b>Crear el Primer Redondeo</b></li>
+                <ul>
+                    <li><b>Fillet:</b></li>
+                    <ul>
+                        <li>Selecciona los bordes del cilindro que acabas de crear y usa la herramienta <b>Fillet</b> para aplicar un radio de 22mm en la parte superior de la sección.</li>
+                        <li>Esto dará la forma redondeada en la transición hacia la siguiente sección del cigüeñal.</li>
+                    </ul>
+                </ul>
+            <li><b>Crear la Parte Intermedia</b></li>
+                <ul>
+                    <li><b>Diámetro de la Sección Intermedia:</b></li>
+                    <ul>
+                        <li>En el plano lateral, observa que el cigüeñal tiene diferentes diámetros. Dibuja un nuevo círculo con diámetro 42 mm.</li>
+                    </ul>
+                </ul>
+                <ul>
+                    <li><b>Extrusión:</b></li>
+                    <ul>
+                        <li>Usa la herramienta <b>Extrude</b> para darle una longitud de 19 mm. Esto formará la sección del cigüeñal de diámetro 42 mm.</li>
+                    </ul>
+                </ul>
+
+            <li><b>Crear los Contrapesos y Secciones del Cigüeñal</b></li>
+                <ul>
+                    <li><b>Redondeo (R10):</b></li>
+                    <ul>
+                        <li>En las zonas donde se producen cambios en el diámetro, como en los contrapesos, usa <b>Fillet</b> con un radio de 10mm para suavizar las transiciones.</li>
+                    </ul>
+                </ul>
+                <ul>
+                    <li><b>Diámetro de la Sección Final:</b></li>
+                    <ul>
+                        <li>Crea otro círculo de diametro 57mm para la sección final del cigüeñal, ubicada en la parte más cercana al extremo del cigüeñal (según las vistas y las medidas).</li>
+                    </ul>
+                </ul>
+                <ul>
+                    <li><b>Extrusión:</b></li>
+                    <ul>
+                        <li>Usa <b>Extrude</b> para darle 38.40 mm de longitud a esta última parte del cigüeñal.</li>
+                    </ul>
+                </ul>
+            <li><b>Crear los Agujeros para los Tornillos</b></li>
+                <ul>
+                    <li><b>Agujeros para Fijación:</b></li>
+                    <ul>
+                        <li>En las secciones indicadas para los agujeros (tal como se muestra en la vista inferior), utiliza la herramienta <b>Hole</b> para crear 6 agujeros con diámetro de 8 mm en la parte final del cigüeñal.</li>
+                        <li>Coloca los agujeros en las posiciones mostradas en el dibujo.</li>
+                    </ul>
+                </ul>
+            <li><b>Crear la Sección Transversal</b></li>
+                <ul>
+                    <li><b>Corte de la Sección:</b></li>
+                    <ul>
+                        <li>Usa <b>Section View</b> para crear la sección transversal del cigüeñal.</li>
+                        <li>Asegúrate de que el corte sea preciso y que coincida con las especificaciones del dibujo, como los diámetros y los radios de curvatura.</li>
+                    </ul>
+                </ul>
+            <li><b>Fillet Adicional en las Secciones</b></li>
+                <ul>
+                    <li><b>Aplicar Fillet en las Esquinas:</b></li>
+                    <ul>
+                        <li>Aplica un radio 22 mm en las secciones que lo requieren, como en la parte más baja de la sección transversal.</li>
+                    </ul>
+                </ul>
+            <li><b>Guardar el Archivo</b></li>
+                <ul>
+                    <li><b>Guardar:</b></li>
+                    <ul>
+                        <li>Una vez terminado el modelado, guarda el archivo con un nombre apropiado, como Cigueñal.ipt.</li>
+                    </ul>
+                </ul>
+            </ol>
+            <p class="fuente">Imagen N9: Modelado en 3D cigueñal</p>
+            <img class="imagen15"src="image15.png">
+            <p class="fuente">Fuente: Elaboración propia</p>
+        </p>
+
+        <p><b>Paso 8: Crear el Retenedor</b>
+        <p><b>Modelo A:</b></p>
+        <ol>
+            <li><b>Modelado para el retenedor:</b>
+                <ul>
+                    <li>Crea un nuevo archivo de pieza y selecciona el plano adecuado.</li>
+                    <li>Usa la herramienta <b>Circle</b> para crear un círculo con diámetro de 26.11 mm.</li>
+                </ul>
+            </li>
+            <li><b>Extrusión del retenedor:</b>
+                <ul>
+                    <li>Usa la herramienta <b>Extrude</b> para darle una altura de 20 mm al retenedor.</li>
+                </ul>
+            </li>
+            <li><b>Forma de la pieza:</b>
+                <ul>
+                    <li>Dibuja el perfil lateral de la pieza</li>
+                    <li>Asegúrate de que la longitud sea 122 mm y la altura de 47.53 mm según las dimensiones proporcionadas en el dibujo.</li>
+                    <li>Usa la herramienta <b>Extrude</b> para darle volumen a la pieza. Asegúrate de que la extrusión tenga una altura de 40 mm.</li>
+                </ul>
+            </li>
+            <li><b>Realizar el Corte de la Cavidad Interna</b>
+                <ul>
+                    <li>Dibuja un círculo en el centro de la parte superior de la pieza, con diámetro de 26.11 mm </li>
+                    <li>Utiliza <b>Extrude Cut</b> para cortar este círculo a través de la pieza, creando una cavidad interna.</li>            
+                </ul>
+            </li>
+            <li><b>Crear los Agujeros para Tornillos</b></li>
+                <ul>
+                    <li>En la parte inferior de la pieza, dibuja dos círculos con diámetro de 8 mm para los agujeros de fijación.</li>
+                    <li>Utiliza la herramienta <b>Hole</b> para crear los agujeros en las posiciones indicadas.</li>
+                </ul>
+            <li><b>Aplicar Radios en las Esquinas</b></li>
+                <ul>
+                    <li>Usa la herramienta <b>Fillet</b> para redondear las esquinas de la pieza, utilizando radio 26 mm en la parte superior y radio 12 mm en la parte inferior, tal como se indica en las vistas.</li>
+                </ul>
+            <li><b>Guardar archivo</b></li>
+                <ul>
+                    <li>Guarda el archivo con un nombre apropiado, como Retenedor_A.ipt.</li>
+                </ul>
+        </ol>
+        </p>
+        <p class="fuente">Imagen N10: Modelado en 3D de retenedores – modelo A</p>
+        <img class="imagen16"src="image16.png"> <img class="imagen17"src="image17.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p><b>Modelo B:</b>
+        <ol>
+            <li><b>Modelado del Retenedor</b></li>
+            <ul>
+                <li>En el plano <b>X-Y</b>, usa la herramienta <b>Circle</b> para dibujar un círculo con diámetro de 38.38 mm.</li>
+                <li>Luego, dibuja un círculo con diámetro de 31 mm centrado en el primer círculo para la cavidad interna de la pieza.</li>
+            </ul>
+            <li><b>Extrusión de la Pieza</b></li>
+            <ul>
+                <li>Usa la herramienta <b>Extrude</b> para darle volumen a la pieza.</li>
+                <li>Altura de la pieza: 20 mm, que es la distancia especificada en el dibujo.</li>
+            </ul>
+            <li><b>Crear la Cavidad Interna (Corte)</b></li>
+            <ul>
+                <li>Dibuja un círculo dentro de la pieza, utilizando las mismas dimensiones para el agujero central, diámetro 26 mm.</li>
+                <li>Usa la herramienta <b>Extrude Cut</b> para crear la cavidad interna a través de la pieza.</li>
+            </ul>
+            <li><b>Crear los Agujeros para Tornillos</b></li>
+            <ul>
+                <li>En la parte inferior de la pieza, dibuja dos círculos diámetro 8 mm para los agujeros de fijación.</li>
+                <li>Utiliza la herramienta <b>Hole</b> para crear los agujeros en las posiciones indicadas.</li>
+            </ul>
+            <li><b>Fillet para los Bordes</b></li>
+            <ul>
+                <li>Utiliza la herramienta <b>Fillet</b> para agregar un radio de 5 mm en la parte inferior, como se muestra en el dibujo.</li>
+                <li>Asegúrate de aplicar <b>fillet</b> en las esquinas donde las superficies se encuentran.</li>
+            </ul>
+            <li><b>Guardar el Archivo</b></li>
+            <ul>
+                <li>Una vez completado el modelado, guarda el archivo con el nombre RetenedorB.ipt.</li>            
+            </ul>
+        </ol>
+        </p>
+        <p class="fuente">Imagen N11: Modelado en 3D de retenedores – modelo B</p>
+        <img class="imagen18"src="image18.png"> <img class="imagen19"src="image19.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+    </div>   
+    </div>
+    <div class="div6">
+    <div class="preparacion">
+        <p><b>4.2.  Preparación para la impresión 3D</b>
+        <p><b>Objetivo:</b></p>
+        <p>Preparar el diseño para impresión 3D en el FabLab.</p>
+        <p><b>Pasos:</b></p>
+        <ol>
+            <li><b>Convertir el Modelo a STL:</b></li>
+            <ul>
+                <li>Asegúrate de exportar el diseño a formato STL en Inventor, que es el formato adecuado para la impresión 3D.</li>
+            </ul>
+            <li><b>Abrir el Archivo en un Software de Impresión 3D (Bambu lab):</b></li>
+            <ul>
+                <li>Importa el archivo STL a un software de impresión 3D para generar el código G necesario para la impresora 3D.</li>
+            </ul>
+            <li><b>Ajustes de Impresión:</b></li>
+            <ul>
+                <li>Elige el material adecuado, como ABS, y configura la impresora. Define la resolución de la impresión y el soporte para piezas complejas si es necesario.</li>
+                <li>Asegúrate de elegir los parámetros correctos de capa, velocidad de impresión, y temperatura.</li>
+            </ul>
+        </ol>
+        <p class="fuente">Imagen N12: Laminado de la Caja de cilindros</p>
+        <img class="imagen20"src="image20.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar cuanto de soporte ( modelo arbol), filamento se usara, tambien el tiempo en el que se demorara en realizar la caja de cilindros.</p>
+        </p>
+        <p class="fuente">Imagen N13: Laminado de la Cigueñal</p>
+        <img class="imagen21"src="image21.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar cuanto de soporte ( modelo arbol), filamento se usara, tambien el tiempo en el que se demorara en realizar el cigüeñal.</p>
+        <p class="fuente">Imagen N14: Laminado de biela, tapa biela, pistón, reten de bulón y cojinete</p>
+        <img class="imagen22"src="image22.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar cuanto de soporte ( modelo arbol), filamento se usara, tambien el tiempo en el que se demorara en realizar la biela, tapa biela, pistón, reten de bulón y cojinete</p>
+        <p class="fuente">Imagen N15: Laminado de retenedores A y B, reten de bulón y cojinete</p>
+        <img class="imagen23"src="image23.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar cuanto de soporte ( modelo arbol), filamento se usara, tambien el tiempo en el que se demorara en realizar retenedores A y B, reten de bulón y cojinete.</p>
+    </div>    
+    </div>
+    <div class="div7">
+    <div class="Impresion">
+        <p><b>4.3. Verificación de la Impresión:</b></p>
+        <p>Antes de iniciar la impresión completa, realiza una prueba de impresión de una parte pequeña del motor para verificar que todo esté correcto.</p>
+        <p class="fuente">Imagen N16: Impresión 3D tapa biela</p>
+        <img class="imagen24"src="image24.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar la impresión de la tapa biela con la impresora Bambu Lab</p>
+        <p class="fuente">Imagen N17: Impresión 3D tapa biela</p>
+        <img class="imagen25"src="image25.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar la pieza tapa biela impresa, para verificar la tolerancias, esta impresión esta en escala 100.</p>
+        <p class="fuente">Imagen N18: Impresión 3D tapa biela</p>
+        <img class="imagen26"src="image26.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar la pieza tapa biela impresa, para verificar la tolerancias, esta impresión esta en escala 80, debido a que se adecua mejor al diseño.</p>
+    </div>
+    </div>
+    <div class="div8">
+    <div class="impre">
+        <p><b>4.4. Impresión del Modelo:</b></p>
+        <p>Imprimimos cada una de las partes del motor de 2 cilindros en 3D, asegurándonos de utilizar el material adecuado (filamento ABS) y que el proceso de impresión sea estable.</p>
+        <p class="fuente">Imagen N19: Impresión 3D final tapa biela</p>
+        <img class="imagen27"src="image27.png"><img class="imagen28"src="image28.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la primera imagen podemos observar la impresión de la tapa biela en la bambu lab, y en la segunda imagen podemos ver las piezas impresas con soporte, que se tendran que retirar.</p>
+        <p class="fuente">Imagen N20: Impresión 3D final caja de cilindros</p>
+        <img class="imagen29"src="image29.png"><img class="imagen30"src="image30.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la primera imagen podemos observar la impresión de la caja de cilindros en la bambu lab, y en la segunda imagen podemos ver la pieza impresa.</p>
+        <p class="fuente">Imagen N21: Impresión 3D final cigüeñal</p>
+        <img class="imagen31"src="image31.png"><img class="imagen32"src="image32.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la primera imagen podemos observar la impresión de la tapa biela en la bambu lab, y en la segunda imagen podemos ver la pieza impresa.</p>
+        <p class="fuente">Imagen N21: Impresión 3D final cigüeñal</p>
+        <img class="imagen33"src="image33.png"><img class="imagen34"src="image34.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la primera imagen podemos observar la impresión del retenedor en la bambu lab, y en la segunda imagen podemos ver la pieza impresa.</p>
+    </div>
+    </div>
+    <div class="div9">
+    <div class="Impresion">
+        <p><b> 4.5. Lijado de las piezas:</b></p>
+        <p>Después de la impresión, se deben retirar los soportes de las piezas impresas y realizar cualquier acabado superficial necesario, como lijado.</p>
+        <p class="fuente">Imagen N23: Herramientas utilizadas para lijar las piezas</p>
+        <img class="imagen35"src="image35.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen se puede observar las herramientas que utilizamos para lihar y quitar soportes</p>
+        <p class="fuente">Imagen N24: Lijado de piezas</p>
+        <img class="imagen36"src="image36.png"><img class="imagen37"src="image37.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen se puede observar como utilizamos las herramientas para lijar las pieazas, para que puedan ensamblarse de manera mas sencilla.</p>
+    </div>
+    </div>
+    <div class="div66">
+    <div class="Ensamble">
+        <p><b>4.6. Ensamble de piezas:</b></p>
+        <p><b>Objetivo:</b></p>
+        <p>Evaluar la calidad del motor impreso y verificar que todas las piezas encajen adecuadamente.</p>
+        <p>Pasos:</p>
+        <ol>
+            <li>Ensambles del Motor:</li>
+            <ul>
+                <li>Una vez impresas todas las piezas, realiza el ensamblaje del motor de 2 cilindros.</li>
+                <li>Verifica que todos los componentes se ensamblen correctamente sin interferencias.</li>
+            </ul>
+        </ol>
+        <p class="fuente">Imagen N25: Ensamble de tapa biela, biela y reten de bulón</p>
+        <img class="imagen38"src="image38.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar que la tapa biela, biela y reten de bulón se ensamblaron correctamente, la tapa biela y biela se unieron mediante tornillos y pernos.</p>
+        <p class="fuente">Imagen N26: Ensamble de cigüeñal</p>
+        <img class="imagen39"src="image39.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar que las dos partes del cigueñal se ensamblaron correctamente, mediante un macho y hembra en el centro de la pieza.</p>
+        <p class="fuente">Imagen N27: Ensamble de caja de cilindro con cigüeñal</p>
+        <img class="imagen40"src="image40.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar que el cigüeñal y la caja de cilindros se lograron ensamblar correctamente.</p>
+        <p class="fuente">Imagen N28: Ensamble de todas las piezas</p>
+        <img class="imagen41"src="image41.png">
+        <p class="fuente">Fuente: Elaboración propia</p>
+        <p>En la imagen podemos observar que todas las piezas se lograron ensamblar correctamente, la caja de cilindro con los retenedores se ensamblaron mediante tornillos y pernos.</p>
+    </div>
+    </div>
+    <div class="div10">
+    <div class="pruebass">
+        <p><b>4.7. Pruebas de Funcionamiento:</b></p>
+        <p>Una vez que el diseño este ensamblado podemos poner a prueba el funcionamiento del motor para verificar la funcionalidad del modelo y ver como sube y bajan los pistones moviendo el cigüeñal.</p>
+        <video class="video11"src="video1.mp4" controls></video>
+        <video class="video12" src="video2.mp4" controls></video>
+    </div>
+    </div>
+    <div class="div12">
+    <div class="dificul">
+        <p><b>5.	DIFICULTADADES EN EL PROCESO DEL PROYECTO</b>
+        <p>Durante el desarrollo del proyecto se presentaron diversas dificultades que influenciaron el avance y la calidad final de las piezas impresas:</p>
+        <ul>
+            <li><b>Retiro de soportes sin dañar la pieza:</b></li>
+            <p>En modelos con cavidades internas, retirar los soportes fue difícil y podía dejar marcas superficiales. Esto aumentó el tiempo de ensamblado.</p>
+            <li><b>Tolerancias estrechas entre piezas móviles:</b></li>
+            <p>El conjunto pistón, bulón, biela requería precisión dimensional. Variaciones mínimas en la impresión afectaban la movilidad y obligaban a lijar o reimprimir.</p>
+        </ul>
+        </p>
+    </div>    
+    </div>
+
+    <div class="div13">
+    <div class="recomendaciones">
+        <p><b>6.	RECOMENDACIONES</b></p>
+        <p>Antes de iniciar cualquier impresión, es clave verificar la calibración completa de la impresora 3D. Esto incluye nivelar correctamente la cama y asegurar un flujo estable del extrusor, porque pequeños errores en esta parte suelen causar desprendimiento de capas, deformaciones o fallas tempranas. Además, conviene revisar detalladamente la orientación de cada pieza en el software de laminado, ya que una posición adecuada reduce el uso de soportes, mejora el acabado superficial y disminuye el tiempo total de impresión.</p>
+    </div>
+    </div>
+    <div class="div14">
+    <div class="conclusiones">
+        <p><b>7.	CONCLUCIONES</b></p>
+        <ul>
+            <li>El proyecto de impresión 3D del motor de dos cilindros permitió aplicar de manera práctica conocimientos sobre modelado CAD y ensamblaje mecánico. A través del proceso se comprobó la importancia de diseñar piezas con medidas precisas y de configurar adecuadamente el software de impresión para obtener resultados de calidad. </li>
+            <li>El ensamblaje del motor evidenció la correcta interacción entre pistón, biela y cigüeñal, lo que permitió visualizar el movimiento alternativo y evaluar la precisión dimensional de las piezas. </li>
+            <li>En conjunto, el proyecto contribuyó al desarrollo de habilidades técnicas esenciales en diseño, impresión 3D y análisis funcional, proporcionando una experiencia integral similar a procesos reales de manufactura en la industria.</li>
+        </ul>
+    </div>
+    </div>
+</body>
+</html>
